@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AuraXaviera/HonorOfKingsAce"><img src="./assets/zenith-id.svg" alt="Zenith. Honor of Kings Ace dalam bahasa Inggris dan Indonesia, di Android dan PC." width="418"></a>
-  <a href="https://github.com/AuraXaviera/AKUN"><img src="./assets/akun-id.svg" alt="AKUN. Kata sandi dan langganan di brankas terenkripsi yang tetap offline." width="418"></a>
+  <a href="https://github.com/AuraXaviera/HonorOfKingsAce"><img src="./assets/zenith-id.svg" alt="Zenith. Honor of Kings Ace dalam bahasa Inggris dan Indonesia, di Android dan PC." width="406"></a>
+  <a href="https://github.com/AuraXaviera/AKUN"><img src="./assets/akun-id.svg" alt="AKUN. Kata sandi dan langganan di brankas terenkripsi yang tetap offline." width="406"></a>
 </p>
 
 ## Ambil aplikasinya

@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AuraXaviera/HonorOfKingsAce"><img src="./assets/zenith.svg" alt="Zenith. Honor of Kings Ace in English and Indonesian, on Android and PC." width="418"></a>
-  <a href="https://github.com/AuraXaviera/AKUN"><img src="./assets/akun.svg" alt="AKUN. Passwords and subscriptions in an encrypted vault that stays offline." width="418"></a>
+  <a href="https://github.com/AuraXaviera/HonorOfKingsAce"><img src="./assets/zenith.svg" alt="Zenith. Honor of Kings Ace in English and Indonesian, on Android and PC." width="406"></a>
+  <a href="https://github.com/AuraXaviera/AKUN"><img src="./assets/akun.svg" alt="AKUN. Passwords and subscriptions in an encrypted vault that stays offline." width="406"></a>
 </p>
 
 ## Get the apps
